@@ -1,7 +1,7 @@
 class Solution:
     def sortedSquares(self, nums: list[int]) -> list[int]:
-        k=[] 
-        for i in nums:
-            k.append(i**2)
+        for i in range(len(nums)):
+            nums[i]=nums[i]*nums[i]
         
-        return sorted(k)
+        nums.sort()
+        return nums        
